@@ -1,0 +1,6 @@
+llm-deploy-project/
+├─ api/          # Flask/FastAPI endpoint
+├─ templates/    # HTML templates for generated apps
+├─ scripts/      # evaluation scripts (round1.py, round2.py, evaluate.py)
+├─ tasks/        # JSON task templates
+└─ README.md
