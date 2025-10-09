@@ -1,0 +1,17 @@
+llm-code-deployer/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py               # FastAPI entrypoint (handles POST requests)
+│   ├── github_utils.py       # GitHub API helper functions
+│   ├── generator.py          # LLM-assisted app generator (placeholder or OpenAI)
+│   ├── deployer.py           # Deploy to GitHub Pages
+│   └── notifier.py           # Notify evaluation_url
+│
+├── tests/
+│   └── test_api.py           # Optional: pytest tests for local validation
+│
+├── requirements.txt
+├── .env                      # Contains GITHUB_TOKEN, SECRET_KEY, etc.
+├── README.md
+└── LICENSE
